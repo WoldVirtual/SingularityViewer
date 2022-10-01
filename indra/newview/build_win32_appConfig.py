@@ -28,6 +28,8 @@
 # COMPLETENESS OR PERFORMANCE.
 # $/LicenseInfo$
 
+import utils.transport
+import utils.session
 import sys, os, re
 from xml.dom.minidom import parse
 
